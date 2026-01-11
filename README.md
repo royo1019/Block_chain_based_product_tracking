@@ -1,1 +1,1 @@
-# Block_chain_based_product_tracking
+ Developed a blockchain-based product registry platform using React and Solidity, enabling secure product registration, tracking, and status updates through smart contracts and a modern web interface.
